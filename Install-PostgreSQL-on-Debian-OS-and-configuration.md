@@ -1,20 +1,20 @@
 INSTALL based on manual (https://wiki.debian.org/PostgreSql#Installation):
-    # apt-get install postgresql postgresql-client
-    # apt-get install /*package*/
+`# apt-get install postgresql postgresql-client`
+`# apt-get install /*package*/`
 Recommended packages:
     postgresql-doc - PostgreSQL documentation.
     pgadmin3 - PostgreSQL administration GUI.
 
 Create a regular system user account using adduser (skip this step to use an existing account): 
-# adduser fears #from regular shell
+`# adduser fears #from regular shell`
 
 After that installation create a database faersdb with db user faers (or any other existing user)
-# su - postgres
-# createuser faers    #from regular shell
-# createdb -O faers faersdb
+`# su - postgres`
+`# createuser faers    #from regular shell`
+`# createdb -O faers faersdb`
 
 START STOP RELOAD postgresql command
-# /etc/init.d/postgresql stop/start/restart
+`# /etc/init.d/postgresql stop/start/restart`
 
 Configure files after installation:
 /etc/postgresql/9.4/main (after change restart postgresql to activate changes)

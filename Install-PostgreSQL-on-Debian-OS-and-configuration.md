@@ -1,6 +1,8 @@
 INSTALL based on manual (https://wiki.debian.org/PostgreSql#Installation):
+
 `# apt-get install postgresql postgresql-client`
 `# apt-get install /*package*/`
+
 Recommended packages:
     postgresql-doc - PostgreSQL documentation.
     pgadmin3 - PostgreSQL administration GUI.

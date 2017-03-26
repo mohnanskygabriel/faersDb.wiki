@@ -1,10 +1,10 @@
 INSTALL based on manual (https://wiki.debian.org/PostgreSql#Installation):
-`# apt-get install postgresql postgresql-client`
-`# apt-get install /*package*/`
+* `# apt-get install postgresql postgresql-client`
+* `# apt-get install /*package*/`
 
 Recommended packages:
-    postgresql-doc - PostgreSQL documentation.
-    pgadmin3 - PostgreSQL administration GUI.
+* `postgresql-doc` - PostgreSQL documentation.
+* `pgadmin3 `- PostgreSQL administration GUI.
 
 Create a regular system user account using adduser (skip this step to use an existing account): 
 `# adduser fears #from regular shell`

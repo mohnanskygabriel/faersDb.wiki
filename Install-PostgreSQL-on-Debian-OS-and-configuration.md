@@ -1,5 +1,4 @@
 INSTALL based on manual (https://wiki.debian.org/PostgreSql#Installation):
-
 `# apt-get install postgresql postgresql-client`
 `# apt-get install /*package*/`
 
@@ -22,13 +21,13 @@ Configure files after installation:
 /etc/postgresql/9.4/main (after change restart postgresql to activate changes)
 
 For allow connection from other computers:
-Configure the pg_hba.conf file to add the line
-host all all IP ADDRESS/PREFIX trust
+Configure the pg_hba.conf file to add the line:
+`host all all IP ADDRESS/PREFIX trust`
 You have to change IP ADDRESS/PREFIX with address of the db for example 192.168.0.17/24
 (24 is mask 255.255.255.0 for another mask you must calculate :/)
 
 Edit the postgresql.conf 
-listen_addresses='*'
+`listen_addresses='*'`
 by default it's localhost, put * to listen to all addresses, or just your client IP to tighten up the security
 
 download client for windows

@@ -5,5 +5,6 @@
 * username
 * password
 
-I have import time 1 minute without showing sql queries with showing sql queries about 3 minutes
+I have import time 1 minute without showing sql queries, with showing sql queries about 3 minutes
+
 `<property name="show_sql">true</property>` - show sql queries (false=don't show queries - it's faster)

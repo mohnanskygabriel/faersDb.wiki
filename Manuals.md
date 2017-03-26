@@ -1,2 +1,1 @@
-1. Install PostgreSQL on Debian OS and configuration
-[Install PostgreSQL on Debian and configuration](https://github.com/mohnanskygabriel/faersDb/wiki/Install-PostgreSQL-on-Debian-OS-and-configuration)
+1. [Install PostgreSQL on Debian and configuration](https://github.com/mohnanskygabriel/faersDb/wiki/Install-PostgreSQL-on-Debian-OS-and-configuration)

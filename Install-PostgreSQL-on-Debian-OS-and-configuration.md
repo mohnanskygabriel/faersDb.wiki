@@ -10,9 +10,9 @@ Create a regular system user account using adduser (skip this step to use an exi
 `# adduser fears #from regular shell`
 
 After that installation create a database faersdb with db user faers (or any other existing user)
-`# su - postgres`
-`# createuser faers    #from regular shell`
-`# createdb -O faers faersdb`
+* `# su - postgres`
+* `# createuser faers    #from regular shell`
+* `# createdb -O faers faersdb`
 
 START STOP RELOAD postgresql command
 `# /etc/init.d/postgresql stop/start/restart`

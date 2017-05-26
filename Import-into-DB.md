@@ -1,12 +1,37 @@
-1. Clone this project into NETBEANS
-2. In projects tree find `Other Sources/src/main/resources/<default package>/hibernate.cfg.xml`
-3. Edit your connection details for DB: 
-* ip:port
-* username
-* password
+1. Package this maven project
+2. In target folder you will find faersDb-1.0-jar-with-dependencies.jar
+3. Open command line in folder where is the .jar and run it with arguments
 
-I have import time 1 minute without showing sql queries, with showing sql queries about 3 minutes
+java -Xmx5500m -jar faersDb-1.0-jar-with-dependencies.jar **/*ARGUMENTS*/**
 
-`<property name="show_sql">true</property>` - show sql queries (false=don't show queries - it's faster)
+-Xmx5500m (Specify the maximum size, in bytes, of the memory allocation pool)
 
-4. Run com.globallogic.faers.app.MainCLI
+**/*ARGUMENTS*/:**
+Download zip files:
+`-download https://api.fda.gov/download.json -directory D:/ZIP/`
+(download all drug/event files into D:/ZIP/ directory
+https://api.fda.gov/download.json is the location of the download.json file updated by openFDA)
+
+Extract zip files:
+`-extract D:/ZIP/ -extractDestination D:/JSON_EXTRACTED/`
+(extract all .zip files from D:/JSON/ directory into D:/JSON_EXTRACTED/ directory)
+
+`-import D:/JSON_EXTRACTED/ -db faers -ip 192.168.0.17 -port 5432 -user faers -pass brutepass`
+(import data from all .json files from directory D:/JSON_EXTRACTED/ including all subfolders and import them into PostgreSQL database with name faersdb with ip 192.168.0.17 listening on port 5432 with user faers userpassword brutepass)
+
+You can make downloading, extraction and importing at once by concatenation:
+`-download https://api.fda.gov/download.json -directory D:/ZIP/ -extract D:/ZIP/ -extractDestination D:/JSON_EXTRACTED/ -import D:/JSON_EXTRACTED/ -db faers -ip 192.168.0.17 -port 5432 -user faers -pass brutepass`
+
+So the complete commands for start will be like:
+
+Only download:
+`java -Xmx5500m -jar faersDb-1.0-jar-with-dependencies.jar -download https://api.fda.gov/download.json -directory D:/ZIP/`
+
+Only extract:
+`java -Xmx5500m -jar faersDb-1.0-jar-with-dependencies.jar -extract D:/ZIP/ -extractDestination D:/JSON_EXTRACTED/`
+
+Only import:
+`java -Xmx5500m -jar faersDb-1.0-jar-with-dependencies.jar -import D:/JSON_EXTRACTED/ -db faers -ip 192.168.0.17 -port 5432 -user faers -pass brutepass`
+
+All:
+`java -Xmx5500m -jar faersDb-1.0-jar-with-dependencies.jar -download https://api.fda.gov/download.json -directory D:/ZIP/ -extract D:/ZIP/ -extractDestination D:/JSON_EXTRACTED/ -import D:/JSON_EXTRACTED/ -db faers -ip 192.168.0.17 -port 5432 -user faers -pass brutepass`

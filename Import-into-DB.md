@@ -2,11 +2,11 @@
 2. In target folder you will find faersDb-1.0-jar-with-dependencies.jar
 3. Open command line in folder where is the .jar and run it with arguments
 
-java -Xmx5500m -jar faersDb-1.0-jar-with-dependencies.jar **/*ARGUMENTS*/**
+java -Xmx5500m -jar faersDb-1.0-jar-with-dependencies.jar **ARGUMENTS**
 
 -Xmx5500m (Specify the maximum size, in bytes, of the memory allocation pool)
 
-**/*ARGUMENTS*/:**
+**ARGUMENTS:**
 Download zip files:
 `-download https://api.fda.gov/download.json -directory D:/ZIP/`
 (download all drug/event files into D:/ZIP/ directory

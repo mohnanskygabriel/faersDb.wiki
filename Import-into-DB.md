@@ -7,6 +7,7 @@ java -Xmx5500m -jar faersDb-1.0-jar-with-dependencies.jar **ARGUMENTS**
 -Xmx5500m (Specify the maximum size, in bytes, of the memory allocation pool)
 
 **ARGUMENTS:**
+
 Download zip files:
 
 `-download https://api.fda.gov/download.json -directory D:/ZIP/`

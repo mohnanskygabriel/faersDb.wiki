@@ -8,11 +8,13 @@ java -Xmx5500m -jar faersDb-1.0-jar-with-dependencies.jar **ARGUMENTS**
 
 **ARGUMENTS:**
 Download zip files:
+
 `-download https://api.fda.gov/download.json -directory D:/ZIP/`
 (download all drug/event files into D:/ZIP/ directory
 https://api.fda.gov/download.json is the location of the download.json file updated by openFDA)
 
 Extract zip files:
+
 `-extract D:/ZIP/ -extractDestination D:/JSON_EXTRACTED/`
 (extract all .zip files from D:/JSON/ directory into D:/JSON_EXTRACTED/ directory)
 

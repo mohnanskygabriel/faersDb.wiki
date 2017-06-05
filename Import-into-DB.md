@@ -22,13 +22,13 @@ Extract zip files:
 
 (extract all .zip files from D:/JSON/ directory and it's subdirectories into D:/JSON_EXTRACTED/ directory)
 
-`-import D:/JSON_EXTRACTED/ -db faers -ip 192.168.0.17 -port 5432 -user faers -pass brutepass`
+`-import D:/JSON_EXTRACTED/ -db faersdb -ip 192.168.0.17 -port 5432 -user faers -pass brutepass`
 
 (import data from all .json files from directory D:/JSON_EXTRACTED/ including all subdirectories and import them into PostgreSQL database with name faersdb with ip 192.168.0.17 listening on port 5432 with user faers userpassword brutepass)
 
 You can make downloading, extraction and importing at once by concatenation:
 
-`-download https://api.fda.gov/download.json -directory D:/ZIP/ -extract D:/ZIP/ -extractDestination D:/JSON_EXTRACTED/ -import D:/JSON_EXTRACTED/ -db faers -ip 192.168.0.17 -port 5432 -user faers -pass brutepass`
+`-download https://api.fda.gov/download.json -directory D:/ZIP/ -extract D:/ZIP/ -extractDestination D:/JSON_EXTRACTED/ -import D:/JSON_EXTRACTED/ -db faersdb -ip 192.168.0.17 -port 5432 -user faers -pass brutepass`
 
 So the complete commands for start will be like:
 
@@ -45,12 +45,12 @@ Only extract:
 
 Only import:
 
-`java -Xmx5500m -jar faersDb-1.0-jar-with-dependencies.jar -import D:/JSON_EXTRACTED/ -db faers -ip 192.168.0.17 -port 5432 -user faers -pass brutepass`
+`java -Xmx5500m -jar faersDb-1.0-jar-with-dependencies.jar -import D:/JSON_EXTRACTED/ -db faersdb -ip 192.168.0.17 -port 5432 -user faers -pass brutepass`
 
 
 All:
 
-`java -Xmx5500m -jar faersDb-1.0-jar-with-dependencies.jar -download https://api.fda.gov/download.json -directory D:/ZIP/ -extract D:/ZIP/ -extractDestination D:/JSON_EXTRACTED/ -import D:/JSON_EXTRACTED/ -db faers -ip 192.168.0.17 -port 5432 -user faers -pass brutepass`
+`java -Xmx5500m -jar faersDb-1.0-jar-with-dependencies.jar -download https://api.fda.gov/download.json -directory D:/ZIP/ -extract D:/ZIP/ -extractDestination D:/JSON_EXTRACTED/ -import D:/JSON_EXTRACTED/ -db faersdb -ip 192.168.0.17 -port 5432 -user faers -pass brutepass`
 
 Of course you can make download and extract first by command:
 

@@ -1,4 +1,4 @@
-1. Clone this maven project into your IDE [GitHub-faersDb](https://github.com/mohnanskygabriel/faersDb.git)
+1. Clone this [GitHub-faersDb](https://github.com/mohnanskygabriel/faersDb.git) maven project into your IDE 
 2. Package or install the project
 3. In target folder you will find faersDb-1.0-jar-with-dependencies.jar
 4. In PostgeSQL database you have to create a new database and a schema with name faers otherwise data will be imported into public schema 

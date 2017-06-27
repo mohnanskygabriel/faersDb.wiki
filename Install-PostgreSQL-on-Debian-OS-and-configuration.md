@@ -20,7 +20,7 @@ START STOP RELOAD postgresql command
 Configure files after installation:
 /etc/postgresql/9.4/main (after change restart postgresql to activate changes)
 
-For allow connection from other computers:
+To allow connection from other computers:
 Configure the pg_hba.conf file to add the line:
 `host all all IP ADDRESS/PREFIX trust`
 You have to change IP ADDRESS/PREFIX with address of the db for example 192.168.0.17/24
